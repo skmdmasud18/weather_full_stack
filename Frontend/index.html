@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Decentralized Weather Predictions</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🌩️ Decentralized Weather Predictions</h1>
+            <button id="connectWalletBtn">Connect Wallet</button>
+        </header>
+
+        <section class="form-section">
+            <form id="submitForm">
+                <h2>📤 Submit a Prediction</h2>
+                <input type="text" id="submitLocation" placeholder="Enter Location" required />
+                <select id="submitCondition" required>
+                    <option value="" disabled selected>Select Condition</option>
+                    <option value="Sunny">Sunny</option>
+                    <option value="Rainy">Rainy</option>
+                    <option value="Cloudy">Cloudy</option>
+                    <option value="Snowy">Snowy</option>
+                    <option value="Windy">Windy</option>
+                    <option value="Stormy">Stormy</option>
+                </select>
+                <button type="submit">Submit</button>
+            </form>
+
+            <form id="getForm">
+                <h2>🔍 Get Predictions</h2>
+                <input type="text" id="getLocation" placeholder="Enter Location" required />
+                <button type="submit">Fetch</button>
+            </form>
+        </section>
+
+        <section id="results" class="results-section"></section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
